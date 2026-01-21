@@ -1,2 +1,2 @@
 # satyam-demo
-In this repository , I'm learning and practicing github command 
+In this repository , I'm learning and practicing github commands.
